@@ -25,12 +25,17 @@ Wszystkie trzy wersje programu zostały uruchomione dla jednego słowa kluczoweg
 
 Wersja programu na GPU została uruchomiona dla 10 słów kluczowych (od `key1.txt` do `key10.txt`) i jednego tekstu wejściowego `text10.txt`. Następnie na podstawie wyników narysowano wykres zależności czasu od liczby znaków wzorca.
 
+### Środowisko testowe
+
+Program testowany był na systemie Windows 10 z 8-rdzeniowym procesorem Intel Core i7-6700HQ i procesorem graficznym NVIDIA GeForce GTX 960M. Czas wykonania algorytmu został zmierzony wykorzystując bibliotekę std::chrono::steady_clock. 
+
 ### Wyniki
 
 Dla każdego zestawu tekstu i wzorca uruchomiono program 10 razy, a na wykresie przedstawiono średni czas.
 
 ![time-benchmarks](https://user-images.githubusercontent.com/45066751/205484022-eb62c83f-2f90-4771-8aee-f5d816f1ce8c.png)
 
+Dla tekstu `text10.txt` oraz wzorca `key1.txt` algorytm na GPU wykonuje się 15.40 razy krócej niż w wersji wielowątkowej na CPU i 28.85 razy krócej niż w wersji jednowątkowej na CPU.
 
 
  
