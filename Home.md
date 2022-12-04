@@ -1,5 +1,14 @@
 # Wyszukiwanie wzorca w tekście przy użyciu algorytmu Knutha-Morrisa-Pratta
 
+## Zakres i cele projektu
+
+Celem projektu była implementacja i porównanie równoległej wersji algorytmu Knutha-Morrisa-Pratta na GPU i CPU. 
+
+## Narzędzia i technologie
+
+Do zaimplementowania algorytmu w wersji na CPU wykorzystano język C++.
+Algorytm w wersji na GPU napisano w języku C++ oraz OpenCL.
+
 ## Pomiary czasu wykonania algorytmów
 
 Dokonano pomiarów i porównania czasu wykonania algorytmów w wersji jednowątkowej na CPU, wersji wielowątkowej na CPU i wersji na GPU.
